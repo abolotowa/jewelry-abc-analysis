@@ -1,5 +1,6 @@
 # ABC Analysis of Jewelry E-commerce Sales
 ![Dashboard](dashboard/dashboard.png)
+🔗 **[View Interactive Dashboard](https://lookerstudio.google.com/reporting/52354b00-89d7-4e6a-a215-06b607322324)**
 
 ## Project Overview
 This project focuses on analyzing sales performance for a jewelry e-commerce store using SQL (PostgreSQL) and data visualization in Google Looker Studio. The primary goal is to categorize the product assortment using the ABC Analysis (based on the Pareto Principle) to optimize inventory management and marketing strategies.
